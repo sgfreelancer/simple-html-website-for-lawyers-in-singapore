@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Law Firm Singapore</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+        }
+        header {
+            background: #1a2a44;
+            color: #fff;
+            padding: 15px 0;
+            text-align: center;
+        }
+        nav {
+            background: #0d1b2a;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #fca311;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f') no-repeat center/cover;
+            color: #fff;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 40px;
+        }
+        .container {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+            background: #fff;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .service-box {
+            flex: 1 1 30%;
+            background: #e9ecef;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        footer {
+            background: #1a2a44;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+        @media (max-width: 768px) {
+            .services {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ABC Law Firm</h1>
+    <p>Trusted Legal Services in Singapore</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Professional Legal Advice You Can Trust</h1>
+    <p>Expert Lawyers in Corporate, Family & Criminal Law</p>
+</section>
+
+<div class="container" id="about">
+    <h2>About Us</h2>
+    <p>
+        We are a leading law firm in Singapore offering reliable and professional legal services.
+        Our experienced lawyers are dedicated to providing practical solutions tailored to your needs.
+    </p>
+</div>
+
+<div class="container" id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>Corporate Law</h3>
+            <p>Business contracts, company setup, and legal compliance.</p>
+        </div>
+        <div class="service-box">
+            <h3>Family Law</h3>
+            <p>Divorce, custody, and family-related legal matters.</p>
+        </div>
+        <div class="service-box">
+            <h3>Criminal Law</h3>
+            <p>Legal defense and representation in criminal cases.</p>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@abclawfirm.sg</p>
+    <p>Phone: +65 1234 5678</p>
+    <p>Address: Singapore</p>
+</div>
+
+<footer>
+    <p>&copy; 2026 ABC Law Firm Singapore. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
